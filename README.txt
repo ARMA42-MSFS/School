@@ -49,3 +49,7 @@ V2.15.8: Einsatz kopieren (ohne Notiz), Wochenübersicht, Unterschriftsfeld im W
 V2.15.9: Bayerische Schulferien 2026/27 nach Kultusministerium und landesweite Feiertage im Kalender markiert. Mehrtägige Einsätze (max. 90 Tage) überspringen Wochenenden, Feiertage, Ferien, belegte und gesperrte Tage. Schulsteckbriefe für Parkplatz, Beginn, Pausen und Hinweise lokal gespeichert. Keine Änderungen an bestehenden Einsätzen.
 
 V2.16 DESIGN ONLY: Kalender, Glass-Karten, Bottom-Navigation, Schulkarten, Touchflächen und mobile Darstellung überarbeitet. app.js, Datenmodell und Speicherlogik bleiben unverändert.
+
+V2.16.1: Offizielle bayerische Schulferien für die Kalenderjahre 2027, 2028 und 2029 (einschließlich der jeweiligen Weihnachtsferien über den Jahreswechsel) ergänzt. Quelle: BayMBl. 2022 Nr. 747, Ferienordnung bis 2029/2030. Vorhandene Einsätze, Schul- und Kilometerdaten sowie Design unverändert.
+
+V2.17: Reines Designupdate mit Liquid Glass 2.0, Premium-Kalender, neuen Schulkarten, Buttonfeedback, schwebender Navigation, ruhigerem Hintergrund, Statistik-Kacheln, Formularen, Statusfarben und systemabhängigem Dark Mode. JavaScript und Daten unverändert.
