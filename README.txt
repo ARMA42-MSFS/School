@@ -38,4 +38,4 @@ V2.15.6: Kilometeränderungen ausschließlich bei manuell hinzugefügten Schulen
 RELEASE: V2.15.6 STABLE
 Eingefrorener Versionsstand. Vorhandene Daten bleiben unter dem unveränderten lokalen Speicherschlüssel. Statische Prüfungen und ein simuliertes Initialisieren der App wurden durchgeführt; ein echter Android-Touch- und Offline-Test ist nicht bestätigt.
 
-STABLE LABEL FIX: Header und HTML-Titel zeigen V2.15.6 STABLE. Neuer Cache-Key, keine Änderung an Funktionen oder localStorage.
+V2.15.7: Schulkurznamen im Kalender, Statusfarben für vergangene/heutige/zukünftige Einsätze, Kilometerprüfung vor Word-Export, validierter Backup-Import mit Sicherheitskopie und 14-Tage-Backuphinweis. Bestehender lokaler Speicher bleibt erhalten.
