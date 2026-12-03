@@ -37,3 +37,5 @@ V2.15.6: Kilometeränderungen ausschließlich bei manuell hinzugefügten Schulen
 
 RELEASE: V2.15.6 STABLE
 Eingefrorener Versionsstand. Vorhandene Daten bleiben unter dem unveränderten lokalen Speicherschlüssel. Statische Prüfungen und ein simuliertes Initialisieren der App wurden durchgeführt; ein echter Android-Touch- und Offline-Test ist nicht bestätigt.
+
+STABLE LABEL FIX: Header und HTML-Titel zeigen V2.15.6 STABLE. Neuer Cache-Key, keine Änderung an Funktionen oder localStorage.
