@@ -53,3 +53,7 @@ V2.16 DESIGN ONLY: Kalender, Glass-Karten, Bottom-Navigation, Schulkarten, Touch
 V2.16.1: Offizielle bayerische Schulferien für die Kalenderjahre 2027, 2028 und 2029 (einschließlich der jeweiligen Weihnachtsferien über den Jahreswechsel) ergänzt. Quelle: BayMBl. 2022 Nr. 747, Ferienordnung bis 2029/2030. Vorhandene Einsätze, Schul- und Kilometerdaten sowie Design unverändert.
 
 V2.17: Reines Designupdate mit Liquid Glass 2.0, Premium-Kalender, neuen Schulkarten, Buttonfeedback, schwebender Navigation, ruhigerem Hintergrund, Statistik-Kacheln, Formularen, Statusfarben und systemabhängigem Dark Mode. JavaScript und Daten unverändert.
+
+RELEASE V2.17 STABLE: Designstand V2.17 eingefroren. App-Logik, Datenbank und localStorage-Schlüssel unverändert. Technische Syntax-/DOM-/ZIP-Prüfungen durchgeführt; Android-Touch- und Offline-Langzeittest nicht bestätigt.
+
+V2.17.1: Samstag und Sonntag im Kalender dunkler dargestellt. Nur CSS und Versionsanzeige/Cache angepasst; V2.17 STABLE bleibt unverändert.
