@@ -20,3 +20,5 @@ ZIP entpacken, sämtliche Dateien auf GitHub Pages hochladen. HTTPS ist für Ser
 V2.14: Route in Google Maps direkt im Einsatzformular öffnen. Start ist die lokal gespeicherte Wohnadresse, sonst aktueller Standort. Kilometer werden weiterhin manuell eingetragen.
 
 V2.14.1: Kalender-Raster und Touch-Bedienung überarbeitet. Monatswechsel, Monatslängen, belegte Tage und Bearbeiten vorhandener Einsätze abgesichert. Keine Datenmigration oder Löschung.
+
+V2.14.2: Kritischer Laufzeitfehler behoben: Maps-Button fehlte im HTML, während JavaScript ihn voraussetzte. Dadurch wurde die gesamte App-Initialisierung vor dem Kalender abgebrochen.
