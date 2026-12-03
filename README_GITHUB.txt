@@ -1,0 +1,5 @@
+ReservePlanung V2.18 FINAL WebApp mit 21 festen Schulentfernungen.
+Alle Dateien direkt in das Stammverzeichnis des GitHub-Pages-Repositories hochladen.
+Kein Capacitor, Android Studio oder npm erforderlich.
+Der PWA-Cache wurde für dieses Update erhöht.
+Bestehende lokale Browserdaten bleiben bei gleicher GitHub-Pages-Adresse erhalten.
