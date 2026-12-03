@@ -122,3 +122,6 @@ nav{bottom:calc(9px + env(safe-area-inset-bottom,0px));background:linear-gradien
     background-image:linear-gradient(rgba(1,4,19,.42),rgba(1,4,19,.42))!important;
   }
 }
+
+/* GitHub WebApp: complete school names in school list */
+#schoolList .school>b{display:block;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;word-break:normal;line-height:1.4;max-height:none}

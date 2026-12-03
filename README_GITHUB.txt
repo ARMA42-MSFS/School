@@ -3,3 +3,5 @@ Alle Dateien direkt in das Stammverzeichnis des GitHub-Pages-Repositories hochla
 Kein Capacitor, Android Studio oder npm erforderlich.
 Der PWA-Cache wurde für dieses Update erhöht.
 Bestehende lokale Browserdaten bleiben bei gleicher GitHub-Pages-Adresse erhalten.
+
+Schulnamen-Fix: In der Schulliste werden alle 21 Stammschulen mit vollem Praefix Grundschule angezeigt. Die internen Schulnamen, IDs, Kilometer und vorhandene Einsaetze bleiben unveraendert.
