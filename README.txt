@@ -59,3 +59,7 @@ RELEASE V2.17 STABLE: Designstand V2.17 eingefroren. App-Logik, Datenbank und lo
 V2.17.1: Samstag und Sonntag im Kalender dunkler dargestellt. Nur CSS und Versionsanzeige/Cache angepasst; V2.17 STABLE bleibt unverändert.
 
 V2.17.2: Wochenend-Dark-Mode korrigiert. Frühere background:...!important-Regeln konnten background-color überdecken. Wochenenden nutzen jetzt eine explizite background-Überschreibung; belegte Wochenenden bleiben farbig, werden aber abgedunkelt. JavaScript und lokale Daten unverändert.
+
+V2.17.3 Display-Fix: Ferien/Feiertage behalten am Wochenende ihre Farbe. Belegte Wochenenden werden nur über eine Hintergrundüberlagerung abgedunkelt; Zahlen und Schulnamen bleiben hell. JavaScript und gespeicherte Daten unverändert.
+
+RELEASE: V2.18 FINAL. Eingefrorener Stand auf Basis V2.17.3 mit Wochenend-/Ferien-/Feiertags-CSS-Korrekturen. App-Logik, Datenstruktur und localStorage-Key unverändert. Technische Prüfungen durchgeführt; Android-Touch- und Offline-Langzeittest nicht bestätigt.

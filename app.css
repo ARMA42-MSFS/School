@@ -84,3 +84,41 @@ nav{bottom:calc(9px + env(safe-area-inset-bottom,0px));background:linear-gradien
   .calendar > .day.has:nth-child(7n + 6),
   .calendar > .day.has:nth-child(7n + 7){filter:brightness(.67)}
 }
+/* V2.17.3: Weekend contrast and holiday priority fixes. */
+/* Weekend holiday/vacation cells retain their semantic colors, including Dark Mode. */
+.calendar > .day.holiday:not(.has):nth-child(7n + 6),
+.calendar > .day.holiday:not(.has):nth-child(7n + 7){
+  background:rgba(174,49,69,.82)!important;
+  border-color:rgba(255,181,189,.56);
+}
+.calendar > .day.vacation:not(.has):not(.holiday):nth-child(7n + 6),
+.calendar > .day.vacation:not(.has):not(.holiday):nth-child(7n + 7){
+  background:rgba(170,116,21,.83)!important;
+  border-color:rgba(255,214,123,.53);
+}
+/* Do not dim the complete element: keep white day numbers and school names bright. */
+.calendar > .day.has:nth-child(7n + 6),
+.calendar > .day.has:nth-child(7n + 7){
+  filter:none!important;
+  background-image:linear-gradient(rgba(4,9,30,.30),rgba(4,9,30,.30))!important;
+  border-color:rgba(255,255,255,.27);
+}
+.calendar > .day.has:nth-child(7n + 6) b,
+.calendar > .day.has:nth-child(7n + 7) b,
+.calendar > .day.has:nth-child(7n + 6) .school-mini,
+.calendar > .day.has:nth-child(7n + 7) .school-mini{
+  color:#fff!important;
+  opacity:1!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.45);
+}
+@media(prefers-color-scheme:dark){
+  .calendar > .day.holiday:not(.has):nth-child(7n + 6),
+  .calendar > .day.holiday:not(.has):nth-child(7n + 7){background:rgba(151,37,57,.87)!important}
+  .calendar > .day.vacation:not(.has):not(.holiday):nth-child(7n + 6),
+  .calendar > .day.vacation:not(.has):not(.holiday):nth-child(7n + 7){background:rgba(143,94,18,.88)!important}
+  .calendar > .day.has:nth-child(7n + 6),
+  .calendar > .day.has:nth-child(7n + 7){
+    filter:none!important;
+    background-image:linear-gradient(rgba(1,4,19,.42),rgba(1,4,19,.42))!important;
+  }
+}
