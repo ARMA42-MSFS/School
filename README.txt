@@ -57,3 +57,5 @@ V2.17: Reines Designupdate mit Liquid Glass 2.0, Premium-Kalender, neuen Schulka
 RELEASE V2.17 STABLE: Designstand V2.17 eingefroren. App-Logik, Datenbank und localStorage-Schlüssel unverändert. Technische Syntax-/DOM-/ZIP-Prüfungen durchgeführt; Android-Touch- und Offline-Langzeittest nicht bestätigt.
 
 V2.17.1: Samstag und Sonntag im Kalender dunkler dargestellt. Nur CSS und Versionsanzeige/Cache angepasst; V2.17 STABLE bleibt unverändert.
+
+V2.17.2: Wochenend-Dark-Mode korrigiert. Frühere background:...!important-Regeln konnten background-color überdecken. Wochenenden nutzen jetzt eine explizite background-Überschreibung; belegte Wochenenden bleiben farbig, werden aber abgedunkelt. JavaScript und lokale Daten unverändert.

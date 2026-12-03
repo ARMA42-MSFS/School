@@ -60,3 +60,27 @@ nav{bottom:calc(9px + env(safe-area-inset-bottom,0px));background:linear-gradien
   .calendar > .day:nth-child(7n + 6),
   .calendar > .day:nth-child(7n + 7){background-color:rgba(2,5,23,.78)!important;box-shadow:inset 0 0 0 999px rgba(0,2,15,.42)}
 }
+/* V2.17.2: Weekend paint fix. Override earlier !important background shorthand. */
+.calendar > .day:nth-child(7n + 6):not(.has),
+.calendar > .day:nth-child(7n + 7):not(.has){
+  background:rgba(9,16,48,.78)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 4px 12px rgba(0,5,30,.18);
+}
+/* Occupied weekend cells retain the assignment category, but are visibly dimmed. */
+.calendar > .day.has:nth-child(7n + 6),
+.calendar > .day.has:nth-child(7n + 7){
+  filter:brightness(.73);
+  border-color:rgba(255,255,255,.25);
+}
+.calendar > .day:nth-child(7n + 6) b,
+.calendar > .day:nth-child(7n + 7) b{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.45)}
+@media(prefers-color-scheme:dark){
+  .calendar > .day:nth-child(7n + 6):not(.has),
+  .calendar > .day:nth-child(7n + 7):not(.has){
+    background:rgba(2,5,23,.92)!important;
+    border-color:rgba(255,255,255,.16);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 4px 15px rgba(0,0,0,.26);
+  }
+  .calendar > .day.has:nth-child(7n + 6),
+  .calendar > .day.has:nth-child(7n + 7){filter:brightness(.67)}
+}
