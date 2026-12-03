@@ -84,18 +84,18 @@ const xml=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
   const bold=options.bold?'<w:b/>':'';
   return `<w:tc><w:tcPr><w:tcW w:w="${options.width||1400}" w:type="dxa"/><w:tcMar><w:top w:w="105" w:type="dxa"/><w:left w:w="110" w:type="dxa"/><w:bottom w:w="105" w:type="dxa"/><w:right w:w="110" w:type="dxa"/></w:tcMar>${bg}</w:tcPr><w:p><w:pPr><w:jc w:val="${align}"/></w:pPr><w:r><w:rPr>${bold}<w:color w:val="${color}"/><w:sz w:val="18"/></w:rPr><w:t xml:space="preserve">${xml(value)}</w:t></w:r></w:p></w:tc>`
  };
- const widths=[1700,5800,2000];
- const makeRow=(values,options={})=>`<w:tr>${values.map((v,i)=>cell(v,{...options,width:widths[i],align:i===2?'right':'left'})).join('')}</w:tr>`;
+ const widths=[1500,4500,1700,1800];
+ const makeRow=(values,options={})=>`<w:tr>${values.map((v,i)=>cell(v,{...options,width:widths[i],align:i>=2?'right':'left'})).join('')}</w:tr>`;
  let table='<w:tbl><w:tblPr><w:tblW w:w="0" w:type="auto"/><w:tblBorders><w:bottom w:val="single" w:sz="5" w:color="CDD5E5"/><w:insideH w:val="single" w:sz="4" w:color="E3E8F2"/></w:tblBorders></w:tblPr><w:tblGrid>'+widths.map(w=>`<w:gridCol w:w="${w}"/>`).join('')+'</w:tblGrid>';
- table+=makeRow(['Datum','Schule','Kilometer'],{bg:'302B82',color:'FFFFFF',bold:true});
+ table+=makeRow(['Datum','Schule','Einfach (km)','Hin/Rück (km)'],{bg:'302B82',color:'FFFFFF',bold:true});
  rows.forEach(({e},i)=>{
   const distance=km(e);if(distance===null)missing++;else total+=distance;
-  table+=makeRow([format(e.date),school(e).name,distance===null?'offen':fmt(distance) + ' km'],{bg:i%2?'FFFFFF':'EFF2FC'});
+  table+=makeRow([format(e.date),school(e).name,e.kmOneWay==null||e.kmOneWay===''?'offen':fmt(e.kmOneWay),distance===null?'offen':e.roundTrip===false?'–':fmt(distance)],{bg:i%2?'FFFFFF':'EFF2FC'});
  });
- table+=makeRow(['GESAMT','',fmt(total)+' km'],{bg:'DDE4FF',bold:true,color:'252064'});
+ table+=makeRow(['GESAMT','',fmt(rows.reduce((sum,{e})=>sum+(e.kmOneWay==null||e.kmOneWay===''?0:Number(e.kmOneWay)),0))+' km',fmt(rows.reduce((sum,{e})=>sum+(e.roundTrip===false?0:(km(e)??0)),0))+' km'],{bg:'DDE4FF',bold:true,color:'252064'});
  table+='</w:tbl>';
  const heading=(text,size=28)=>`<w:p><w:pPr><w:spacing w:after="160"/></w:pPr><w:r><w:rPr><w:b/><w:color w:val="302B82"/><w:sz w:val="${size}"/></w:rPr><w:t>${xml(text)}</w:t></w:r></w:p>`;
- const summary=`${heading('ReservePlanung | Monatlicher Einsatznachweis',32)}${paragraph(label+'   •   '+rows.length+' Einsatztage   •   '+periods+' Unterrichtsstunden')}${paragraph('Wohnort / Startadresse: '+origin)}${paragraph('Kilometerangaben: einfache Strecke je Schule; Hin-/Rückfahrt entsprechend der jeweiligen Auswahl.')}`;
+ const summary=`${heading('ReservePlanung | Monatlicher Einsatznachweis',32)}${paragraph(label+'   •   '+rows.length+' Einsatztage   •   '+periods+' Unterrichtsstunden')}${paragraph('Wohnort / Startadresse: '+origin)}${paragraph('Einfach: einfache Schulstrecke. Hin/Rück: doppelte Strecke, nur bei ausgewählter Hin- und Rückfahrt. Bei einfacher Fahrt steht dort ein Strich.')}`;
  const footer=`${paragraph('Erfasste Gesamtstrecke: '+fmt(total)+' km',true)}${paragraph('Einsätze ohne Kilometerangabe: '+missing)}${paragraph('Erstellt am: '+new Date().toLocaleDateString('de-DE'))}${paragraph('Ort, Datum: ______________________________')}${paragraph('Unterschrift: ______________________________')}${paragraph('Hinweis: Die Kilometer stammen aus den gespeicherten Einsatzdaten. Fehlende Werte werden nicht geschätzt.')}`;
  const document=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${summary}${table}${footer}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="850" w:right="750" w:bottom="850" w:left="750"/></w:sectPr></w:body></w:document>`;
  const files=[['[Content_Types].xml','<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>'],['_rels/.rels','<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>'],['word/document.xml',document]];

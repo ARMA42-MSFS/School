@@ -7,3 +7,5 @@ Bestehende lokale Browserdaten bleiben bei gleicher GitHub-Pages-Adresse erhalte
 Schulnamen-Fix: In der Schulliste werden alle 21 Stammschulen mit vollem Praefix Grundschule angezeigt. Die internen Schulnamen, IDs, Kilometer und vorhandene Einsaetze bleiben unveraendert.
 
 Korrektur 2: Die Namen aller 21 Stammschulen werden unabhaengig von der Kilometer-Sperrlogik als vollstaendige Grundschulnamen gerendert. CSS/JS-Cache-Busting aktiv.
+
+Word-Export: Spalten Datum, Schule, Einfach (km), Hin/Rueck (km); Monats-Gesamtstrecke weiterhin unter der Tabelle.
