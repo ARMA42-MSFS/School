@@ -1,3 +1,7 @@
+ReservePlanung V2.15.9
+
+Aktuelle Version: V2.15.9
+
 ReservePlanung V2.14
 
 NEU
@@ -43,3 +47,5 @@ V2.15.7: Schulkurznamen im Kalender, Statusfarben für vergangene/heutige/zukün
 V2.15.8: Einsatz kopieren (ohne Notiz), Wochenübersicht, Unterschriftsfeld im Word-Bericht, Monatsabschluss mit Sperre/Entsperre und schreibgeschützte Datenprüfung. Bestehender localStorage-Key unverändert.
 
 V2.15.9: Bayerische Schulferien 2026/27 nach Kultusministerium und landesweite Feiertage im Kalender markiert. Mehrtägige Einsätze (max. 90 Tage) überspringen Wochenenden, Feiertage, Ferien, belegte und gesperrte Tage. Schulsteckbriefe für Parkplatz, Beginn, Pausen und Hinweise lokal gespeichert. Keine Änderungen an bestehenden Einsätzen.
+
+V2.16 DESIGN ONLY: Kalender, Glass-Karten, Bottom-Navigation, Schulkarten, Touchflächen und mobile Darstellung überarbeitet. app.js, Datenmodell und Speicherlogik bleiben unverändert.
