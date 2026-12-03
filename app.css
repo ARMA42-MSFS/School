@@ -5,3 +5,5 @@
 
 /* V2.15 school database */
 .school label{margin:8px 0}.school input{max-width:280px}.school .actions{justify-content:flex-start}.school .actions button{font-size:13px}#schoolDialog .row{align-items:center}
+
+.fixed-distance{padding:10px 12px;border-radius:12px;background:#ffffff1b;border:1px solid #ffffff40}#entryKm[readonly]{background:#dfe4f0;color:#46516a;cursor:default}

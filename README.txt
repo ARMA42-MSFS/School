@@ -27,4 +27,13 @@ V2.15: Kilometer-Stammdatenbank pro Schule und Wohnadresse; neue Schulen manuell
 
 V2.15.1: Alle 21 bislang hinterlegten Schulstammdaten werden in der lokalen Schuldatenbank ergänzt. Bestehende Einträge und ihre Indizes werden nicht verändert. Fehlende Adressen/Telefonnummern werden aus der vorhandenen App-Stammliste ergänzt. Kilometer werden nicht erfunden und bleiben bis zur manuellen Eingabe offen.
 
-V2.15.2: 21 vom Nutzer erfasste einfache Fahrtstrecken als Standardwerte in der Schuldatenbank. Bereits gespeicherte Werte und historische Einsätze bleiben unverändert. Die Entfernungsvorgaben sind an die bisherige Wohnadresse gebunden. Bei erstmaliger Eingabe des Wohnorts werden die Werte dorthin übernommen; bei einem späteren Wohnortwechsel werden sie nicht automatisch für den neuen Wohnort verwendet.
+V2.15.3: Word-Monatsbericht mit Querformat, kontrastreicher Kopfzeile, alternierenden Zeilenfarben, Summenzeile, Datum, Einsatzzeit und lesbaren Kilometerwerten. Berechnungslogik unverändert.
+
+V2.15.4: Word-Export im Hochformat, Tabelle nur Datum, Schule und Kilometer inklusive Gesamtsumme.
+
+V2.15.5: Kilometer der 21 vordefinierten Schulen schreibgeschützt. Manuell hinzugefügte Schulen behalten die Bearbeitungsmöglichkeit. Historische Einsatzkilometer werden nicht überschrieben.
+
+V2.15.6: Kilometeränderungen ausschließlich bei manuell hinzugefügten Schulen. Für die 21 Stammschulen auch beim Speichern serverloser App-Logik gesperrt. Historische Einsatzkilometer bleiben erhalten.
+
+RELEASE: V2.15.6 STABLE
+Eingefrorener Versionsstand. Vorhandene Daten bleiben unter dem unveränderten lokalen Speicherschlüssel. Statische Prüfungen und ein simuliertes Initialisieren der App wurden durchgeführt; ein echter Android-Touch- und Offline-Test ist nicht bestätigt.
