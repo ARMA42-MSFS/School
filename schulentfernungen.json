@@ -1,0 +1,27 @@
+{
+  "format": "ReservePlanung-Schulentfernungen",
+  "unit": "km_einfache_Strecke",
+  "schools": [
+    {"name":"Aresing","km":30.2},
+    {"name":"Berg im Gau","km":14},
+    {"name":"Bergheim","km":8.2},
+    {"name":"Brunnen","km":19},
+    {"name":"Burgheim","km":15},
+    {"name":"Ehekirchen","km":11},
+    {"name":"Gachenbach","km":30},
+    {"name":"Karlshuld","km":12},
+    {"name":"Karlskron","km":22},
+    {"name":"Königsmoos","km":8},
+    {"name":"Langenmosen","km":15},
+    {"name":"Mühlried","km":26},
+    {"name":"Neuburg St. Franziskus","km":3},
+    {"name":"Neuburg Englischer Garten","km":3},
+    {"name":"Neuburg Ost","km":4},
+    {"name":"Neuburg Schwalbanger","km":2},
+    {"name":"Oberhausen","km":6.5},
+    {"name":"Rennertshofen","km":14},
+    {"name":"Schrobenhausen","km":26},
+    {"name":"Waidhofen","km":25},
+    {"name":"Weichering","km":13}
+  ]
+}

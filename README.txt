@@ -26,3 +26,5 @@ V2.14.2: Kritischer Laufzeitfehler behoben: Maps-Button fehlte im HTML, während
 V2.15: Kilometer-Stammdatenbank pro Schule und Wohnadresse; neue Schulen manuell hinzufügen. Historische Einsatzkilometer bleiben unverändert. Monatssumme, Word-Bericht und Backup-Erinnerung verbessert. Daten bleiben im bisherigen lokalen Speicher.
 
 V2.15.1: Alle 21 bislang hinterlegten Schulstammdaten werden in der lokalen Schuldatenbank ergänzt. Bestehende Einträge und ihre Indizes werden nicht verändert. Fehlende Adressen/Telefonnummern werden aus der vorhandenen App-Stammliste ergänzt. Kilometer werden nicht erfunden und bleiben bis zur manuellen Eingabe offen.
+
+V2.15.2: 21 vom Nutzer erfasste einfache Fahrtstrecken als Standardwerte in der Schuldatenbank. Bereits gespeicherte Werte und historische Einsätze bleiben unverändert. Die Entfernungsvorgaben sind an die bisherige Wohnadresse gebunden. Bei erstmaliger Eingabe des Wohnorts werden die Werte dorthin übernommen; bei einem späteren Wohnortwechsel werden sie nicht automatisch für den neuen Wohnort verwendet.
