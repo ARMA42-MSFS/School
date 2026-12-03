@@ -18,3 +18,5 @@ INSTALLATION
 ZIP entpacken, sämtliche Dateien auf GitHub Pages hochladen. HTTPS ist für Service Worker/PWA erforderlich.
 
 V2.14: Route in Google Maps direkt im Einsatzformular öffnen. Start ist die lokal gespeicherte Wohnadresse, sonst aktueller Standort. Kilometer werden weiterhin manuell eingetragen.
+
+V2.14.1: Kalender-Raster und Touch-Bedienung überarbeitet. Monatswechsel, Monatslängen, belegte Tage und Bearbeiten vorhandener Einsätze abgesichert. Keine Datenmigration oder Löschung.
