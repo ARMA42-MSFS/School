@@ -39,3 +39,7 @@ RELEASE: V2.15.6 STABLE
 Eingefrorener Versionsstand. Vorhandene Daten bleiben unter dem unveränderten lokalen Speicherschlüssel. Statische Prüfungen und ein simuliertes Initialisieren der App wurden durchgeführt; ein echter Android-Touch- und Offline-Test ist nicht bestätigt.
 
 V2.15.7: Schulkurznamen im Kalender, Statusfarben für vergangene/heutige/zukünftige Einsätze, Kilometerprüfung vor Word-Export, validierter Backup-Import mit Sicherheitskopie und 14-Tage-Backuphinweis. Bestehender lokaler Speicher bleibt erhalten.
+
+V2.15.8: Einsatz kopieren (ohne Notiz), Wochenübersicht, Unterschriftsfeld im Word-Bericht, Monatsabschluss mit Sperre/Entsperre und schreibgeschützte Datenprüfung. Bestehender localStorage-Key unverändert.
+
+V2.15.9: Bayerische Schulferien 2026/27 nach Kultusministerium und landesweite Feiertage im Kalender markiert. Mehrtägige Einsätze (max. 90 Tage) überspringen Wochenenden, Feiertage, Ferien, belegte und gesperrte Tage. Schulsteckbriefe für Parkplatz, Beginn, Pausen und Hinweise lokal gespeichert. Keine Änderungen an bestehenden Einsätzen.
