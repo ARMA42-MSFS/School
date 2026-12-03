@@ -2,3 +2,6 @@
 
 /* V2.14.1 calendar layout hotfix */
 .calendar,.weekdays{display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;gap:5px;width:100%;min-width:0}.day{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-width:0;width:100%;min-height:52px;touch-action:manipulation;position:relative;line-height:1.25}.day b{font-size:13px}.day .dot{line-height:1;margin-top:4px}.blank{min-width:0;min-height:48px}.weekdays span{min-width:0;text-align:center}@media(max-width:380px){.calendar,.weekdays{gap:3px}.day{min-height:45px;padding:5px 1px}.day b{font-size:12px}}
+
+/* V2.15 school database */
+.school label{margin:8px 0}.school input{max-width:280px}.school .actions{justify-content:flex-start}.school .actions button{font-size:13px}#schoolDialog .row{align-items:center}

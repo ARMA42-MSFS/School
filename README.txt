@@ -22,3 +22,7 @@ V2.14: Route in Google Maps direkt im Einsatzformular öffnen. Start ist die lok
 V2.14.1: Kalender-Raster und Touch-Bedienung überarbeitet. Monatswechsel, Monatslängen, belegte Tage und Bearbeiten vorhandener Einsätze abgesichert. Keine Datenmigration oder Löschung.
 
 V2.14.2: Kritischer Laufzeitfehler behoben: Maps-Button fehlte im HTML, während JavaScript ihn voraussetzte. Dadurch wurde die gesamte App-Initialisierung vor dem Kalender abgebrochen.
+
+V2.15: Kilometer-Stammdatenbank pro Schule und Wohnadresse; neue Schulen manuell hinzufügen. Historische Einsatzkilometer bleiben unverändert. Monatssumme, Word-Bericht und Backup-Erinnerung verbessert. Daten bleiben im bisherigen lokalen Speicher.
+
+V2.15.1: Alle 21 bislang hinterlegten Schulstammdaten werden in der lokalen Schuldatenbank ergänzt. Bestehende Einträge und ihre Indizes werden nicht verändert. Fehlende Adressen/Telefonnummern werden aus der vorhandenen App-Stammliste ergänzt. Kilometer werden nicht erfunden und bleiben bis zur manuellen Eingabe offen.
