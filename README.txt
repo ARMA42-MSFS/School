@@ -1,18 +1,20 @@
-ReservePlanung V2.12 Minimal
+ReservePlanung V2.14
 
-DREI SEITEN
-1. Planung: nächster Einsatz, Monatskalender, Einsatz anlegen/bearbeiten/löschen und Einsatznotizen.
-2. Schulen: alle hinterlegten Grundschulen mit Adresse, Telefonnummer, Suche, Route vom aktuellen Standort und Direktanruf.
-3. Monat: ausschließlich Übersicht des aktuellen Monats mit Einsätzen, Schulen, Unterrichtsstunden, Gesamtzeit und Einsatznotizen.
+NEU
+- Maximal ein neuer Einsatz pro Datum. Vorhandene Einsätze können bearbeitet werden.
+- Bereits gespeicherte doppelte Alt-Einträge werden NICHT gelöscht. Sie bleiben erhalten.
+- Entfernung in km als einfache Strecke je Einsatz manuell eintragen, Hin-/Rückfahrt optional.
+- Wohnort/Startadresse nur unter Einstellungen lokal speichern.
+- Monatlicher Word-Export als echte .docx-Datei mit erfassten Kilometern.
+- Backup als JSON, Wiederherstellung mit Bestätigung.
 
-DATEN
-Die App nutzt weiterhin den lokalen Speicher-Schlüssel reservepilot-v2.5, damit vorhandene Daten aus der bisherigen App übernommen werden können. Alte Zusatzfelder werden nicht angezeigt, aber nicht aktiv zerstört.
+DATENMIGRATION
+Der bisherige lokale Schlüssel reservepilot-v2.5 wird absichtlich weiterverwendet. Beim Update auf derselben GitHub-Pages-Adresse und im selben Browserprofil bleiben die bestehenden Einträge erhalten. Vor der Aktualisierung nach Möglichkeit ein Backup erstellen. Ein Wechsel der Domain oder das Löschen von Browserdaten kann lokale Daten unzugänglich machen.
 
-PWA
-Für vollständige PWA-/Offline-Funktionen über HTTPS bereitstellen, z. B. GitHub Pages. Der Service-Worker-Cache ist reservepilot-v2.10.0.
+KILOMETER
+Die PWA berechnet keine Routenentfernung automatisch. Kilometer werden manuell anhand der tatsächlich gefahrenen Strecke eingetragen. Der Export kennzeichnet fehlende Angaben ausdrücklich als offen. Für Hin- und Rückfahrt wird die einfache Strecke verdoppelt.
 
-V2.12: Monatsübersicht kann jetzt mit Vor/Zurück zwischen Monaten blättern. Monat und Jahr sind zusätzlich direkt auswählbar; „Aktueller Monat“ springt zurück zum laufenden Monat.
+INSTALLATION
+ZIP entpacken, sämtliche Dateien auf GitHub Pages hochladen. HTTPS ist für Service Worker/PWA erforderlich.
 
-V2.12: Rebranding auf ReservePlanung, Liquid-Glass-Design, neuer Hintergrund und Logo der Grundschule Rennertshofen integriert.
-
-V2.12.1: Schullogo Rennertshofen wieder entfernt; Glass-Fenster transparenter gestaltet, Hintergrund stärker sichtbar.
+V2.14: Route in Google Maps direkt im Einsatzformular öffnen. Start ist die lokal gespeicherte Wohnadresse, sonst aktueller Standort. Kilometer werden weiterhin manuell eingetragen.
